@@ -1,5 +1,5 @@
 import { getContext, setContext, untrack } from 'svelte';
-import { ConvexClient, type ConvexClientOptions } from 'convex/browser';
+import { ConvexClient, type ConvexClientOptions, type ConvexClientInterface } from 'convex/browser';
 import {
 	type FunctionReference,
 	type FunctionArgs,
@@ -11,8 +11,8 @@ import { BROWSER } from 'esm-env';
 
 const _contextKey = '$$_convexClient';
 
-export const useConvexClient = (): ConvexClient => {
-	const client = getContext(_contextKey) as ConvexClient | undefined;
+export const useConvexClient = (): ConvexClientInterface => {
+	const client = getContext(_contextKey) as ConvexClientInterface | undefined;
 	if (!client) {
 		throw new Error(
 			'No ConvexClient was found in Svelte context. Did you forget to call setupConvex() in a parent component?'
@@ -21,7 +21,7 @@ export const useConvexClient = (): ConvexClient => {
 	return client;
 };
 
-export const setConvexClientContext = (client: ConvexClient): void => {
+export const setConvexClientContext = (client: ConvexClientInterface): void => {
 	setContext(_contextKey, client);
 };
 

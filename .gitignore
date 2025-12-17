@@ -16,3 +16,6 @@ vite.config.ts.timestamp-*
 /blob-report/
 /playwright/.cache/
 pnpm-lock.yaml
+
+# Local development files
+bun.lock

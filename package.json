@@ -1,7 +1,7 @@
 {
 	"name": "convex-svelte",
 	"author": "Convex, Inc. <no-reply@convex.dev>",
-	"version": "0.0.12",
+	"version": "0.0.13-alpha",
 	"license": "Apache-2.0",
 	"homepage": "https://convex.dev",
 	"repository": {
@@ -39,7 +39,8 @@
 	"exports": {
 		".": {
 			"types": "./dist/index.d.ts",
-			"svelte": "./dist/index.js"
+			"svelte": "./dist/index.js",
+			"default": "./dist/index.js"
 		}
 	},
 	"peerDependencies": {
@@ -54,7 +55,7 @@
 		"@sveltejs/vite-plugin-svelte": "^4.0.4",
 		"@types/eslint": "^9.6.1",
 		"@types/node": "^22.17.1",
-		"convex": "^1.25.4",
+		"convex": "github:ericsampson/convex-js#feat/convex-client-interface",
 		"eslint": "^9.33.0",
 		"eslint-config-prettier": "^9.1.2",
 		"eslint-plugin-svelte": "^2.46.1",
